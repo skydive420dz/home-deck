@@ -1,0 +1,17 @@
+#+title: Home Deck
+
+Home Deck is the small private web dashboard previously embedded in
+=nixos-dotfiles=. It now lives as a separate repo so the NixOS dotfiles can
+stay focused on machine configuration.
+
+* Layout
+
+- =app/= contains the Python server, status collector, and static web assets.
+- =nix/nixos-module.nix= is the old MSI service module, parked here for the
+  future standalone package/module pass.
+- =docs/home-deck.org= keeps the original operating notes.
+
+* Current State
+
+The NixOS service is intentionally disabled/removed from =nixos-dotfiles= for
+now. Re-enable it later by turning this repo into a proper flake/package module.
